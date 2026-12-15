@@ -321,5 +321,7 @@ body {
   text-decoration: none;
   transition: transform .15s ease, background .15s ease;
 }
+.promo-links a { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.promo-logo { width: 20px; height: 20px; border-radius: 5px; flex: none; }
 .promo-links a:hover,
 .promo-links a:focus-visible { transform: translateY(-1px); background: #1d1d1d; outline: none; }

@@ -285,3 +285,41 @@ body {
   .cursor { animation: none; }
   .link, .cta, .cta span, .socials a { transition: none; }
 }
+
+/* ---------- Higgsfield promo strip ---------- */
+.promo {
+  margin: -24px 0 28px;
+  padding: 12px 12px 12px;
+  border-radius: 16px;
+  background: #d1fe17;
+  color: #0a0a0a;
+  text-align: center;
+  box-shadow: 0 0 28px rgba(209, 254, 23, 0.25);
+}
+.promo-title {
+  font-weight: 700;
+  font-size: 0.74rem;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  margin-bottom: 9px;
+}
+.promo-title span { opacity: 0.55; padding: 0 2px; }
+.promo-links {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.promo-links a {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #0a0a0a;
+  color: #d1fe17;
+  font-size: 0.86rem;
+  font-weight: 700;
+  white-space: nowrap;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: transform .15s ease, background .15s ease;
+}
+.promo-links a:hover,
+.promo-links a:focus-visible { transform: translateY(-1px); background: #1d1d1d; outline: none; }

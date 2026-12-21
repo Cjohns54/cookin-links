@@ -325,3 +325,14 @@ body {
 .promo-logo { width: 20px; height: 20px; border-radius: 5px; flex: none; }
 .promo-links a:hover,
 .promo-links a:focus-visible { transform: translateY(-1px); background: #1d1d1d; outline: none; }
+
+/* ---------- CapCut promo strip ---------- */
+.promo--capcut {
+  background: #2f6bff;
+  color: #ffffff;
+  margin-bottom: 12px;
+  box-shadow: 0 0 28px rgba(47, 107, 255, 0.35);
+}
+.promo--capcut + .promo { margin-top: 0; }
+.promo--capcut .promo-title { white-space: normal; }
+.promo--capcut .promo-links a { color: #ffffff; }
